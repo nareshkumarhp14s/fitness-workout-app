@@ -19,25 +19,25 @@ class MealRecommendCell extends StatelessWidget {
           gradient: LinearGradient(
             colors: isEvent
                 ? [
-                    TColor.primaryColor2.withOpacity(0.5),
-                    TColor.primaryColor1.withOpacity(0.5)
+                    TColor.primaryColor2.withValues(alpha: 0.5),
+                    TColor.primaryColor1.withValues(alpha: 0.5)
                   ]
                 : [
-                    TColor.secondaryColor2.withOpacity(0.5),
-                    TColor.secondaryColor1.withOpacity(0.5)
+                    TColor.secondaryColor2.withValues(alpha: 0.5),
+                    TColor.secondaryColor1.withValues(alpha: 0.5)
                   ],
           ),
-          borderRadius:  BorderRadius.circular(25)),
+          borderRadius: BorderRadius.circular(25)),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Image.asset(
-                fObj["image"].toString(),
-                width: media.width * 0.3,
-                height: media.width * 0.25,
-                fit: BoxFit.contain,
-              ),
+            fObj["image"].toString(),
+            width: media.width * 0.3,
+            height: media.width * 0.25,
+            fit: BoxFit.contain,
+          ),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 15),
             child: Text(

@@ -81,7 +81,7 @@ class _LoginViewState extends State<LoginView> {
                     ),
                   ],
                 ),
-               const Spacer(),
+                const Spacer(),
                 RoundButton(
                     title: "Login",
                     onPressed: () {
@@ -100,7 +100,7 @@ class _LoginViewState extends State<LoginView> {
                     Expanded(
                         child: Container(
                       height: 1,
-                      color: TColor.gray.withOpacity(0.5),
+                      color: TColor.gray.withValues(alpha: 0.5),
                     )),
                     Text(
                       "  Or  ",
@@ -109,7 +109,7 @@ class _LoginViewState extends State<LoginView> {
                     Expanded(
                         child: Container(
                       height: 1,
-                      color: TColor.gray.withOpacity(0.5),
+                      color: TColor.gray.withValues(alpha: 0.5),
                     )),
                   ],
                 ),
@@ -129,7 +129,7 @@ class _LoginViewState extends State<LoginView> {
                           color: TColor.white,
                           border: Border.all(
                             width: 1,
-                            color: TColor.gray.withOpacity(0.4),
+                            color: TColor.gray.withValues(alpha: 0.4),
                           ),
                           borderRadius: BorderRadius.circular(15),
                         ),
@@ -153,7 +153,7 @@ class _LoginViewState extends State<LoginView> {
                           color: TColor.white,
                           border: Border.all(
                             width: 1,
-                            color: TColor.gray.withOpacity(0.4),
+                            color: TColor.gray.withValues(alpha: 0.4),
                           ),
                           borderRadius: BorderRadius.circular(15),
                         ),

@@ -118,7 +118,7 @@ class _ExercisesStepDetailsState extends State<ExercisesStepDetails> {
                     width: media.width,
                     height: media.width * 0.43,
                     decoration: BoxDecoration(
-                        color: TColor.black.withOpacity(0.2),
+                        color: TColor.black.withValues(alpha: 0.2),
                         borderRadius: BorderRadius.circular(20)),
                   ),
                   IconButton(
@@ -229,9 +229,12 @@ class _ExercisesStepDetailsState extends State<ExercisesStepDetails> {
                     height: 40,
                     decoration: BoxDecoration(
                       border: Border(
-                        top: BorderSide(color: TColor.gray.withOpacity(0.2), width: 1),
+                        top: BorderSide(
+                            color: TColor.gray.withValues(alpha: 0.2),
+                            width: 1),
                         bottom: BorderSide(
-                            color: TColor.gray.withOpacity(0.2), width: 1),
+                            color: TColor.gray.withValues(alpha: 0.2),
+                            width: 1),
                       ),
                     ),
                   ),

@@ -147,8 +147,8 @@ class _PhotoProgressViewState extends State<PhotoProgressView> {
                     height: media.width * 0.4,
                     decoration: BoxDecoration(
                         gradient: LinearGradient(colors: [
-                          TColor.primaryColor2.withOpacity(0.4),
-                          TColor.primaryColor1.withOpacity(0.4)
+                          TColor.primaryColor2.withValues(alpha: 0.4),
+                          TColor.primaryColor1.withValues(alpha: 0.4)
                         ]),
                         borderRadius: BorderRadius.circular(20)),
                     child: Row(
@@ -193,7 +193,7 @@ class _PhotoProgressViewState extends State<PhotoProgressView> {
                   padding:
                       const EdgeInsets.symmetric(vertical: 15, horizontal: 15),
                   decoration: BoxDecoration(
-                    color: TColor.primaryColor2.withOpacity(0.3),
+                    color: TColor.primaryColor2.withValues(alpha: 0.3),
                     borderRadius: BorderRadius.circular(15),
                   ),
                   child: Row(
@@ -218,8 +218,7 @@ class _PhotoProgressViewState extends State<PhotoProgressView> {
                             Navigator.push(
                               context,
                               MaterialPageRoute(
-                                builder: (context) =>
-                                    const ComparisonView(),
+                                builder: (context) => const ComparisonView(),
                               ),
                             );
                           },

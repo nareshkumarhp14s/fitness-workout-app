@@ -19,8 +19,8 @@ class WhatTrainRow extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 15, horizontal: 20),
           decoration: BoxDecoration(
             gradient: LinearGradient(colors: [
-              TColor.primaryColor2.withOpacity(0.3),
-              TColor.primaryColor1.withOpacity(0.3)
+              TColor.primaryColor2.withValues(alpha: 0.3),
+              TColor.primaryColor1.withValues(alpha: 0.3)
             ]),
             borderRadius: BorderRadius.circular(15),
           ),
@@ -41,7 +41,7 @@ class WhatTrainRow extends StatelessWidget {
                       height: 4,
                     ),
                     Text(
-                      "${wObj["exercises"].toString()} | ${ wObj["time"].toString() }" ,
+                      "${wObj["exercises"].toString()} | ${wObj["time"].toString()}",
                       style: TextStyle(
                         color: TColor.gray,
                         fontSize: 12,
@@ -57,7 +57,7 @@ class WhatTrainRow extends StatelessWidget {
                           title: "View More",
                           fontSize: 10,
                           type: RoundButtonType.textGradient,
-                          elevation:0.05,
+                          elevation: 0.05,
                           fontWeight: FontWeight.w400,
                           onPressed: () {}),
                     )
@@ -74,7 +74,7 @@ class WhatTrainRow extends StatelessWidget {
                     width: 80,
                     height: 80,
                     decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(0.54),
+                      color: Colors.white.withValues(alpha: 0.54),
                       borderRadius: BorderRadius.circular(40),
                     ),
                   ),

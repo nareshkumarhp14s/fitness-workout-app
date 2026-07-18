@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import '../common/colo_extension.dart';
@@ -6,7 +5,8 @@ import '../common/colo_extension.dart';
 class TitleSubtitleCell extends StatelessWidget {
   final String title;
   final String subtitle;
-  const TitleSubtitleCell({super.key, required this.title, required this.subtitle});
+  const TitleSubtitleCell(
+      {super.key, required this.title, required this.subtitle});
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +31,7 @@ class TitleSubtitleCell extends StatelessWidget {
             child: Text(
               title,
               style: TextStyle(
-                  color: TColor.white.withOpacity(0.7),
+                  color: TColor.white.withValues(alpha: 0.7),
                   fontWeight: FontWeight.w500,
                   fontSize: 14),
             ),

@@ -1,4 +1,3 @@
-
 import 'package:fitness/common/colo_extension.dart';
 import 'package:flutter/material.dart';
 
@@ -6,7 +5,11 @@ class TodayTargetCell extends StatelessWidget {
   final String icon;
   final String value;
   final String title;
-  const TodayTargetCell({super.key, required this.icon, required this.value, required this.title});
+  const TodayTargetCell(
+      {super.key,
+      required this.icon,
+      required this.value,
+      required this.title});
 
   @override
   Widget build(BuildContext context) {
@@ -20,7 +23,7 @@ class TodayTargetCell extends StatelessWidget {
       child: Row(
         children: [
           Image.asset(
-           icon,
+            icon,
             width: 40,
             height: 40,
             fit: BoxFit.contain,
@@ -46,7 +49,7 @@ class TodayTargetCell extends StatelessWidget {
                 child: Text(
                   value,
                   style: TextStyle(
-                      color: TColor.white.withOpacity(0.7),
+                      color: TColor.white.withValues(alpha: 0.7),
                       fontWeight: FontWeight.w700,
                       fontSize: 14),
                 ),

@@ -177,7 +177,7 @@ class _WorkoutDetailViewState extends State<WorkoutDetailView> {
                         width: 50,
                         height: 4,
                         decoration: BoxDecoration(
-                            color: TColor.gray.withOpacity(0.3),
+                            color: TColor.gray.withValues(alpha: 0.3),
                             borderRadius: BorderRadius.circular(3)),
                       ),
                       SizedBox(
@@ -223,10 +223,13 @@ class _WorkoutDetailViewState extends State<WorkoutDetailView> {
                           icon: "assets/img/time.png",
                           title: "Schedule Workout",
                           time: "5/27, 09:00 AM",
-                          color: TColor.primaryColor2.withOpacity(0.3),
+                          color: TColor.primaryColor2.withValues(alpha: 0.3),
                           onPressed: () {
-
-                              Navigator.push(context, MaterialPageRoute(builder: (context) => const WorkoutScheduleView() )  );
+                            Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                    builder: (context) =>
+                                        const WorkoutScheduleView()));
                           }),
                       SizedBox(
                         height: media.width * 0.02,
@@ -235,7 +238,7 @@ class _WorkoutDetailViewState extends State<WorkoutDetailView> {
                           icon: "assets/img/difficulity.png",
                           title: "Difficulity",
                           time: "Beginner",
-                          color: TColor.secondaryColor2.withOpacity(0.3),
+                          color: TColor.secondaryColor2.withValues(alpha: 0.3),
                           onPressed: () {}),
                       SizedBox(
                         height: media.width * 0.05,

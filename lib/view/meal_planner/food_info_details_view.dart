@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:readmore/readmore.dart';
 
 import '../../common_widget/food_step_detail_row.dart';
-import 'meal_schedule_view.dart';
 
 class FoodInfoDetailsView extends StatefulWidget {
   final Map mObj;
@@ -173,7 +172,7 @@ class _FoodInfoDetailsViewState extends State<FoodInfoDetailsView> {
                             width: 50,
                             height: 4,
                             decoration: BoxDecoration(
-                                color: TColor.gray.withOpacity(0.3),
+                                color: TColor.gray.withValues(alpha: 0.3),
                                 borderRadius: BorderRadius.circular(3)),
                           ),
                         ],
@@ -247,8 +246,10 @@ class _FoodInfoDetailsViewState extends State<FoodInfoDetailsView> {
                                   decoration: BoxDecoration(
                                       gradient: LinearGradient(
                                         colors: [
-                                          TColor.primaryColor2.withOpacity(0.4),
-                                          TColor.primaryColor1.withOpacity(0.4)
+                                          TColor.primaryColor2
+                                              .withValues(alpha: 0.4),
+                                          TColor.primaryColor1
+                                              .withValues(alpha: 0.4)
                                         ],
                                       ),
                                       borderRadius: BorderRadius.circular(10)),
@@ -437,9 +438,7 @@ class _FoodInfoDetailsViewState extends State<FoodInfoDetailsView> {
                         padding: const EdgeInsets.symmetric(horizontal: 15),
                         child: RoundButton(
                             title: "Add to ${widget.mObj["name"]} Meal",
-                            onPressed: () {
-                             
-                            }),
+                            onPressed: () {}),
                       ),
                     ],
                   ),
